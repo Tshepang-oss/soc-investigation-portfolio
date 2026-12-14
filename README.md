@@ -1,6 +1,25 @@
-# Kudu Financial Services SOC investigation portfolio
+# SOC investigation portfolio
 
-**Tshepang Ralebofu | Junior SOC Analyst portfolio**
+**Tshepang Ralebofu | Junior SOC Analyst**
+
+## Investigations and labs
+
+| Project | Focus |
+| --- | --- |
+| [Kudu Financial Services](#kudu-financial-services) | Alert triage, incident escalation and handovers across three simulated SOC shifts |
+| [Phishing Unfolding](phishing-unfolding.md) | Correlating email, endpoint and DNS evidence in Kibana |
+| [XWorm malware analysis](xworm-analysis.md) | Comparing static findings with recorded sandbox behaviour |
+| [LetsDefend alert triage](security-labs.md#letsdefend-alert-triage) | VPN authentication, Windows process activity and voucher phishing |
+| [High-severity incident review](security-labs.md#high-severity-incident-review) | Establishing the impact of three gateway and web alerts |
+| [Phishing queue review](security-labs.md#phishing-queue-review) | Comparing blocked and allowed connections across five alerts |
+| [Active Directory administration](security-labs.md#active-directory-administration) | Organisational units and delegated account management |
+
+## Python projects
+
+- [PyBank ATM](https://github.com/Tshepang-oss/pybank-atm) — command-line banking simulation with account classes, transfers and transaction history.
+- [Robot Cheerleader](https://github.com/Tshepang-oss/first-code/blob/main/cheerleader.py) — a short Python exercise in loops, conditionals and string formatting.
+
+## Kudu Financial Services
 
 This case study covers three simulated SOC shifts completed for the Zaio Cybersecurity Bootcamp using the Athena simulator. Kudu Financial Services is the training scenario. The case study summarises my analyst decisions and recommended response actions.
 
