@@ -23,15 +23,21 @@
 
 ## NahamStore
 
-**TryHackMe · Completed 18 December 2026**
+**TryHackMe · 12/12 tasks completed (100%) · 18 December 2026**
 
-I completed [NahamStore](https://tryhackme.com/room/nahamstore), a simulated e-commerce security assessment. I examined cross-site scripting (XSS), insecure direct object references (IDOR) and server-side request forgery (SSRF).
+I completed [NahamStore](https://tryhackme.com/room/nahamstore), a simulated e-commerce security assessment. The first three tasks covered the introduction, setup and reconnaissance. The remaining nine focused on web application vulnerabilities.
 
 | Risk | What I would check during a security review |
 | --- | --- |
-| XSS | Whether the application encodes user input for the context where it appears in the browser. |
-| IDOR | Whether the server checks that the signed-in user has permission to access each requested record. |
-| SSRF | Whether the application restricts outbound requests to approved destinations and checks redirects. |
+| Cross-site scripting (XSS) | Whether the application encodes user input for the context where it appears in the browser. |
+| Open redirect | Whether the application restricts redirect destinations to trusted locations. |
+| Cross-site request forgery (CSRF) | Whether the server validates anti-CSRF tokens on requests that change account settings. |
+| Insecure direct object references (IDOR) | Whether the server checks that the signed-in user has permission to access each requested record. |
+| Local file inclusion (LFI) | Whether the application limits file access to approved resources. |
+| Server-side request forgery (SSRF) | Whether the application restricts outbound requests to approved destinations and checks redirects. |
+| XML external entities (XXE) | Whether XML parsers disable external entity resolution. |
+| Remote code execution (RCE) | Whether untrusted input can reach code or command execution functions. |
+| SQL injection | Whether database queries use parameters to keep user input separate from SQL instructions. |
 
 **SOC takeaway:** For a suspected access-control incident, I would compare the signed-in account, the requested record’s owner and the application’s authorisation decision. A successful HTTP response alone cannot establish whether the user was entitled to the data.
 
