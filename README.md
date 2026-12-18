@@ -6,6 +6,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [MFA number matching and authenticator enrolment](#mfa-number-matching-and-authenticator-enrolment) | SOC Simulator · Completed 5/5 · First Response badge |
 | [Kudu Financial Services](#kudu-financial-services) | Alert triage, incident escalation and handovers across three simulated SOC shifts |
 | [Phishing Unfolding](phishing-unfolding.md) | Correlating email, endpoint and DNS evidence in Kibana |
 | [XWorm malware analysis](xworm-analysis.md) | Comparing static findings with recorded sandbox behaviour |
@@ -18,6 +19,16 @@
 
 - [PyBank ATM](https://github.com/Tshepang-oss/pybank-atm) — command-line banking simulation with account classes, transfers and transaction history.
 - [Robot Cheerleader](https://github.com/Tshepang-oss/first-code/blob/main/cheerleader.py) — a short Python exercise in loops, conditionals and string formatting.
+
+## MFA number matching and authenticator enrolment
+
+**SOC Simulator · 18 December 2026 · Completed 5/5 · First Response badge (Rare)**
+
+I completed [Number Matching Bypassed by a Second Text, Then a New Authenticator](https://www.socsimulator.com/training-operations/last-shift-approved-at-2206), my first operation in *The Shift Before Christmas*.
+
+The scenario connects two identity events. A second text message helped bypass a number-matching prompt, then a new authenticator was registered. The registration matters because it could give someone a way to sign in again after the initial session ends.
+
+**How I would triage this alert:** I would compare the sign-in and registration timestamps, check the device and session details, and verify the change with the account owner through a trusted channel. If the owner denied the registration, I would escalate for session revocation and removal of the unauthorised authenticator, then review subsequent sign-ins.
 
 ## Kudu Financial Services
 
