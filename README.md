@@ -6,6 +6,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [NahamStore](#nahamstore) | TryHackMe · Web application security, access control and server-side requests |
 | [MFA number matching and authenticator enrolment](#mfa-number-matching-and-authenticator-enrolment) | SOC Simulator · Completed 5/5 · First Response badge |
 | [Kudu Financial Services](#kudu-financial-services) | Alert triage, incident escalation and handovers across three simulated SOC shifts |
 | [Phishing Unfolding](phishing-unfolding.md) | Correlating email, endpoint and DNS evidence in Kibana |
@@ -19,6 +20,20 @@
 
 - [PyBank ATM](https://github.com/Tshepang-oss/pybank-atm) — command-line banking simulation with account classes, transfers and transaction history.
 - [Robot Cheerleader](https://github.com/Tshepang-oss/first-code/blob/main/cheerleader.py) — a short Python exercise in loops, conditionals and string formatting.
+
+## NahamStore
+
+**TryHackMe · Completed 18 December 2026**
+
+I completed [NahamStore](https://tryhackme.com/room/nahamstore), a simulated e-commerce security assessment. I examined cross-site scripting (XSS), insecure direct object references (IDOR) and server-side request forgery (SSRF).
+
+| Risk | What I would check during a security review |
+| --- | --- |
+| XSS | Whether the application encodes user input for the context where it appears in the browser. |
+| IDOR | Whether the server checks that the signed-in user has permission to access each requested record. |
+| SSRF | Whether the application restricts outbound requests to approved destinations and checks redirects. |
+
+**SOC takeaway:** For a suspected access-control incident, I would compare the signed-in account, the requested record’s owner and the application’s authorisation decision. A successful HTTP response alone cannot establish whether the user was entitled to the data.
 
 ## MFA number matching and authenticator enrolment
 
