@@ -6,6 +6,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [Proof of Delivery](#proof-of-delivery) | SOC Simulator · Cryptominer investigation using Sysmon DNS events and firewall logs · 7/8 tasks |
 | [NahamStore](#nahamstore) | TryHackMe · Web application security, access control and server-side requests |
 | [MFA number matching and authenticator enrolment](#mfa-number-matching-and-authenticator-enrolment) | SOC Simulator · Completed 5/5 · First Response badge |
 | [Kudu Financial Services](#kudu-financial-services) | Alert triage, incident escalation and handovers across three simulated SOC shifts |
@@ -20,6 +21,16 @@
 
 - [PyBank ATM](https://github.com/Tshepang-oss/pybank-atm) — command-line banking simulation with account classes, transfers and transaction history.
 - [Robot Cheerleader](https://github.com/Tshepang-oss/first-code/blob/main/cheerleader.py) — a short Python exercise in loops, conditionals and string formatting.
+
+## Proof of Delivery
+
+**SOC Simulator · In progress · 7 of 8 tasks as of 18 December 2026**
+
+In [Proof of Delivery](https://www.socsimulator.com/training-operations/last-shift-proof-of-delivery), I investigated a suspected cryptominer on a parcel tracking server. The key question was which hostname the miner queried just before it opened a long outbound connection.
+
+I filtered the SIEM for Sysmon Event ID 22, which records DNS queries. Adding the affected server to the filter narrowed the results from **28 events to 13**. The shorter list included routine Windows lookups, so I checked which process issued each query and when it ran.
+
+**Next step:** Compare the DNS response addresses and timestamps with the destination and start time of the long FortiGate session. That correlation would help distinguish the miner’s traffic from routine background activity before recommending a domain block.
 
 ## NahamStore
 
